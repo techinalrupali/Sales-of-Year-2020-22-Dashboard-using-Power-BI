@@ -103,4 +103,4 @@ The dashboard contains four core analytical views plus supervisor selector contr
 ### 🧑‍💻 Author
 
 **Rupali Birajdar**  
-Aspiring Data Analyst | Power BI | Excel | SQL | Python
+Aspiring Data Analyst | Power BI | Excel | SQL | Python | Tableau
